@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+out/
+target/
+
+# IDE files
+.vscode/
+.idea/
+
+# Benchmark logs
+sequential_output.txt
+multithreaded_output.txt
